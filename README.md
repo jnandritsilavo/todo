@@ -53,3 +53,6 @@ No specific configuration is required unless you wish to customize the style or 
 
 ## Author
 Developed by JEAN NARIVELO.
+## License
+
+Released under the MIT License. See [LICENSE](LICENSE).
